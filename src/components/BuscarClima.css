@@ -1,0 +1,150 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  font-family: "Poppins", sans-serif;
+}
+
+.sub-container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  transition: transform 0.3s ease;
+}
+
+.sub-container:hover {
+  transform: translateY(-5px);
+}
+
+.container-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.container-info img {
+  width: 100px;
+  height: 100px;
+  filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.2));
+}
+
+.container-info h2 {
+  font-size: 4rem;
+  margin: 0;
+  color: #333;
+  font-weight: 600;
+}
+
+.container-info h3 {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.container-info p {
+  font-size: 1.1rem;
+  color: #888;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 2px solid #eee;
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #00feba;
+}
+
+button {
+  background: #00feba;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #00c993;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.sub-container {
+  animation: fadeIn 0.8s ease-out;
+}
+
+.loader {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #00feba;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 10px;
+}
